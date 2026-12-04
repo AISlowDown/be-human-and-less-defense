@@ -115,6 +115,10 @@ When citations are dumped into a list, explain or group their roles using the su
 Preserve every citation rather than deleting references to shorten the sentence. Flag unsupported
 attributions if the cited content is unavailable.
 
+Treat repeated `needs`, `common`, `can`, and `may` as review signals, not prohibited words. Name the actual requirement, shared condition, capability, or uncertainty instead of mechanically substituting synonyms. Use direct statements in place of avoidable `how`, `why`, and `which` clauses in narrative prose. Avoid semicolons joining prose clauses and rhetorical dashes. Preserve technical hyphens, numerical ranges, mathematical signs, quoted wording, source titles, citation punctuation, and necessary uncertainty.
+
+A study can be cited in multiple sections when each use supports a different point. Give the full description where the finding is central; elsewhere retain only the detail that supports that section, such as an indicator, a mechanism, or a data requirement. Remove repeated narration rather than deleting attribution or using a citation to support a different claim.
+
 ## Academic style pass
 
 Remove or recast these patterns when they add no specific meaning:
