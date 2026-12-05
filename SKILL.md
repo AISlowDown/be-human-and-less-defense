@@ -100,6 +100,10 @@ the Result Explainer workflow supplies the evidence and analytical structure.
 
 ## Claim-evidence alignment
 
+### Numerical representation consistency
+
+Keep numerical notation consistent within every sentence and across parallel technical quantities. Do not mix Arabic numerals and spelled-out English number words for the same quantity, unit, or paired count (for example, never write `10 seconds ... ten ... one-second segments`; write `10 s ... 10 ... 1 s segments`, or consistently use numerals for all measured quantities, durations, counts of segments/runs/epochs/clients, and experimental parameters). Reserve spelled-out words strictly for non-technical prose counts when applied uniformly.
+
 For each empirical claim, check its evidence and scope. Replace vague praise such as `robust` or
 `superior` with the existing metric, tested condition, comparator, and figure/table reference when
 available. Attach an existing evidence pointer or soften an unsupported claim. Do not fabricate
